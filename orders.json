@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ORD-1796200957136-295",
+    "kotNumber": 226,
+    "tableNumber": "1",
+    "customerName": "deep shelar",
+    "typedOrder": "Cart Order",
+    "items": [
+      {
+        "id": "spirit-4",
+        "name": "Old Monk Original XXX Dark Rum (180ml)",
+        "category": "spirits",
+        "price": 270,
+        "description": "Iconic legend with vanilla and caramel oak notes. Best with chilled Thums Up.",
+        "volume": "180 ml",
+        "isVeg": true,
+        "isBestSeller": true,
+        "tag": "Timeless Classic",
+        "quantity": 1
+      }
+    ],
+    "total": 284,
+    "status": "new",
+    "createdAt": "2026-12-02T08:42:37.136Z"
+  },
+  {
+    "id": "ORD-1795166114234-462",
+    "kotNumber": 942,
+    "tableNumber": "5",
+    "customerName": "Deep Shelar",
+    "typedOrder": "2 Chilled Kingfishers, 1 Chicken Sukka",
+    "items": [],
+    "total": 0,
+    "status": "new",
+    "createdAt": "2026-11-20T09:15:14.234Z"
+  },
+  {
+    "id": "ORD-1732104812-401",
+    "kotNumber": 104,
+    "tableNumber": "3",
+    "customerName": "Suresh Kale",
+    "typedOrder": "Please serve Kingfisher chilled first with peanut masala. Keep handi medium spicy.",
+    "items": [
+      {
+        "id": "beer-1",
+        "name": "Kingfisher Premium Lager (650ml)",
+        "price": 240,
+        "quantity": 2,
+        "isVeg": true
+      },
+      {
+        "id": "chk-1",
+        "name": "Hotel Jaydeep Peanut Masala",
+        "price": 90,
+        "quantity": 1,
+        "isVeg": true
+      },
+      {
+        "id": "handi-1",
+        "name": "Special Gavran Chicken Handi",
+        "price": 480,
+        "quantity": 1,
+        "isVeg": false
+      },
+      {
+        "id": "rb-3",
+        "name": "Jowar / Bajra Bhakri (Hot Clay Tawa)",
+        "price": 25,
+        "quantity": 4,
+        "isVeg": true
+      }
+    ],
+    "total": 1187,
+    "status": "new",
+    "createdAt": "2026-11-20T14:35:00.000Z"
+  }
+]
